@@ -22,8 +22,7 @@ wheels/
 MANIFEST
 
 # PyTorch
-*.pth
-*.pt
+# (model files excluded in Model checkpoints section)
 
 # Jupyter Notebook
 .ipynb_checkpoints
@@ -64,13 +63,48 @@ wandb/
 
 # Dataset files (too large for GitHub)
 dataset/
+data/
 *.tif
 *.tiff
+*.tiff.aux.xml
+*.aux.xml
 
-# Model checkpoints
+# Generated images and outputs
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.svg
+output/
+outputs/
+results/
+visualization/
+visualizations/
+plots/
+figures/
+images/
+
+# Model checkpoints and weights
 best_model/
 checkpoints/
 models/
+*.pth
+*.pt
+*.h5
+*.hdf5
+*.ckpt
+*.pkl
+*.pickle
+saved_models/
+weights/
+
+# Evaluation outputs
+evaluation_*.png
+confusion_matrix*.png
+*_confusion_matrix.png
+*_results.png
+*_output.png
 
 # Temporary files
 tmp/
